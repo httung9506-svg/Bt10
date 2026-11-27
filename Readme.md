@@ -34,10 +34,11 @@ Chương trình kết nối MongoDB thành công, hiển thị danh sách 4 sinh
 
 ## 5. Hình ảnh minh chứng
 
-Ảnh 1: Code chương trình bai10.js.
+### Ảnh 1: Code chương trình
+![Code](code.png)
 
-Ảnh 2: Kết quả chạy chương trình trên Terminal.
+### Ảnh 2: Kết quả chạy chương trình
+![Kết quả](ketqua.png)
 
-Ảnh 3: Dữ liệu trên MongoDB Compass.
-
-![mongodb](mongodb.png)
+### Ảnh 3: Dữ liệu MongoDB Compass
+![MongoDB](mongodb.png)
