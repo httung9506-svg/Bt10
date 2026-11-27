@@ -39,3 +39,5 @@ Chương trình kết nối MongoDB thành công, hiển thị danh sách 4 sinh
 Ảnh 2: Kết quả chạy chương trình trên Terminal.
 
 Ảnh 3: Dữ liệu trên MongoDB Compass.
+
+![mongodb](mongodb.png)
